@@ -3,13 +3,18 @@ payload:
 - DOMAIN,accounts.meta.com
 - DOMAIN,accountscenter.meta.com
 - DOMAIN,ai.developer.meta.com
+- DOMAIN,aicode.clients.google.com
+- DOMAIN,aicode.clients6.google.com
+- DOMAIN,alkalicore-pa.clients.google.com
 - DOMAIN,alkalicore-pa.clients6.google.com
+- DOMAIN,alkalimakersuite-pa.clients.google.com
 - DOMAIN,alkalimakersuite-pa.clients6.google.com
 - DOMAIN,anthropic-com.ghost.io
 - DOMAIN,anthropic.auth0.com
 - DOMAIN,anthropic.com.cdn.cloudflare.net
 - DOMAIN,antigravity-pa.googleapis.com
 - DOMAIN,antigravity.googleapis.com
+- DOMAIN,antigravity.static.usercontent.goog
 - DOMAIN,api.cloudflare.com
 - DOMAIN,api.msn.com
 - DOMAIN,api.statsig.com
@@ -61,6 +66,7 @@ payload:
 - DOMAIN,static.cloudflareinsights.com
 - DOMAIN,storage.googleapis.com
 - DOMAIN,sydney.bing.com
+- DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 - DOMAIN-KEYWORD,chatgpt-async-webps-prod
 - DOMAIN-KEYWORD,datadog
