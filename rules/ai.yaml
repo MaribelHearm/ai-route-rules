@@ -43,6 +43,7 @@ payload:
 - DOMAIN,cdn.wanxai.com
 - DOMAIN,cdn.workos.com
 - DOMAIN,challenges.cloudflare.com
+- DOMAIN,clawhub.com
 - DOMAIN,client-api.arkoselabs.com
 - DOMAIN,client-telemetry.us-east-1.amazonaws.com
 - DOMAIN,cloudaicompanion.googleapis.com
@@ -136,6 +137,7 @@ payload:
 - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 - DOMAIN,workos.imgix.net
+- DOMAIN,www.clawhub.com
 - DOMAIN-KEYWORD,chatgpt-async-webps-prod
 - DOMAIN-KEYWORD,datadog
 - DOMAIN-KEYWORD,openai
@@ -368,6 +370,7 @@ payload:
 - DOMAIN-SUFFIX,notebooklm.google
 - DOMAIN-SUFFIX,notebooklm.google.com
 - DOMAIN-SUFFIX,notegpt.io
+- DOMAIN-SUFFIX,notegpt.jp
 - DOMAIN-SUFFIX,novelai.net
 - DOMAIN-SUFFIX,novita.ai
 - DOMAIN-SUFFIX,oaistatic.com
